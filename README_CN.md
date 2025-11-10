@@ -16,17 +16,24 @@
 
 ## 安装
 
-### 方式一：使用 Go 安装
+### 方式一：下载 Release (推荐)
+
+🚀 **v1.0.0** [从 GitHub Releases 下载](https://github.com/cerebralatlas/un-ncm/releases/latest)
+
+- Windows 版本：`un-ncm-v1.0.0-windows-amd64.zip`
+- 解压后运行 `un-ncm.exe`
+
+### 方式二：使用 Go 安装
 
 ```bash
-go install github.com/yourusername/un-ncm@latest
+go install github.com/cerebralatlas/un-ncm@latest
 ```
 
-### 方式二：从源码编译
+### 方式三：从源码编译
 
 ```bash
 # 克隆仓库
-git clone https://github.com/yourusername/un-ncm.git
+git clone https://github.com/cerebralatlas/un-ncm.git
 cd un-ncm
 
 # 编译

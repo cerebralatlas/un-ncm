@@ -16,17 +16,24 @@ A command-line tool written in Go to decrypt NetEase Cloud Music (NCM) encrypted
 
 ## Installation
 
-### Option 1: Install via Go
+### Option 1: Download Release (Recommended)
+
+🚀 **v1.0.0** [Download from GitHub Releases](https://github.com/cerebralatlas/un-ncm/releases/latest)
+
+- Windows: `un-ncm-v1.0.0-windows-amd64.zip`
+- Extract and run `un-ncm.exe`
+
+### Option 2: Install via Go
 
 ```bash
-go install github.com/yourusername/un-ncm@latest
+go install github.com/cerebralatlas/un-ncm@latest
 ```
 
-### Option 2: Build from Source
+### Option 3: Build from Source
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/un-ncm.git
+git clone https://github.com/cerebralatlas/un-ncm.git
 cd un-ncm
 
 # Build
